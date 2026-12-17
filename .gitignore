@@ -1,0 +1,8 @@
+__pycache__/
+*.sqlite3
+*.sqlite3-*
+*.session
+*.session-journal
+downloads/
+thumbnails/
+.env
